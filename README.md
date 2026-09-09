@@ -1,32 +1,57 @@
-# Practical Work 3: Functions, Files, and Exceptions
+# Practical Work 3: Functions, Files, and Exception Handling
 
 This project is a practical work for the "Object-Oriented Programming" course.
 
 ## Description
 
-This practice covers developing modular programs using functions, reading and writing text files, and implementing robust exception handling to prevent runtime crashes.
+The main objective of this practice is to learn how to work with functions in Python, master methods for reading, writing, and appending files, and apply mechanisms for exception handling.
 
 ## Programs Included
 
-- **`task1_functions.py`**: Implements basic functions with different argument types (positional, keyword, and default).
-- **`task2_files.py`**: Demonstrates file system operations, including reading, writing, and appending data to text files.
-- **`task3_exceptions.py`**: Shows how to gracefully handle runtime errors (like `ValueError` and `FileNotFoundError`) using `try-except` blocks.
-- **`example.txt`**: A test fixture file used for reading operations.
+### 1. Working with Functions (`task1_functions.py`)
+Contains the implementation of 6 mini-functions. Features a frequency dictionary (using both `dict` and `collections.Counter`), palindrome check via string slicing `s[::-1]`, tax calculation using `if-elif-else`, square root calculation using Newton's method via a `while` loop, and exponentiation/substring search using built-in methods.
+
+### 2. File Operations (`task2_files.py`)
+Implements functions for file operations in different modes: read (`'r'`), write (`'w'`), and append (`'a'`). It extensively uses the `with open()` context manager to ensure automatic file closure after operations.
+
+### 3. Exception Handling (`task3_exceptions.py`)
+Utilizes a `try...except ValueError` loop to continually prompt the user until a valid number is entered. It handles `FileNotFoundError` for missing files and defines a custom `NegativeNumberError` exception (inheriting from `Exception`) which is manually raised when a number is less than zero.
 
 ## How to Compile and Run
 
 Ensure you have Python 3 installed on your system. You can run any of the scripts directly from the terminal:
 
 ```bash
-python3 task3_exceptions.py
+python3 task1_functions.py
 ```
 
 ## Example Usage
 
-Example run of **`task3_exceptions.py`**:
+**Task 1 (`task1_functions.py`)**
 ```text
-Введіть число: Wayland
-Помилка: це не число. Спробуйте ще раз.
+$ python3 task1_functions.py
+{'apple': 3, 'banana': 2, 'orange': 1}
+{'apple': 3, 'banana': 2, 'orange': 1}
+True
+20000.0
+1024
+4.0
+2
+```
+
+**Task 2 (`task2_files.py`)**
+```text
+$ python3 task2_files.py
+Це тестовий файл example.txt
+Він створений для перевірки функції читання.
+Усе працює чудово!
+
+--- Читання завершено ---
+```
+
+**Task 3 (`task3_exceptions.py`)**
+```text
+$ python3 task3_exceptions.py
 Введіть число: 256
 Ви успішно ввели число: 256.0
 Файл не знайдено.
