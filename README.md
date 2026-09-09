@@ -39,6 +39,8 @@ True
 2
 ```
 
+![Execution demonstration](screenshot1.png)
+
 **Task 2 (`task2_files.py`)**
 ```text
 $ python3 task2_files.py
@@ -49,6 +51,8 @@ $ python3 task2_files.py
 --- Читання завершено ---
 ```
 
+![Execution demonstration](screenshot2.png)
+
 **Task 3 (`task3_exceptions.py`)**
 ```text
 $ python3 task3_exceptions.py
@@ -57,6 +61,8 @@ $ python3 task3_exceptions.py
 Файл не знайдено.
 Помилка: число від'ємне!
 ```
+
+![Execution demonstration](screenshot3.png)
 
 ## Contributing
 
